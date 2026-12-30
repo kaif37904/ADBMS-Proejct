@@ -1,4 +1,4 @@
-# GadgetHub — WT Project (HTML, CSS, JavaScript + SQL)
+# GadgetHub — ADBMS (HTML, CSS, JavaScript + SQL)
 
 Frontend: **HTML + CSS + JavaScript** · Backend: **Node.js (Express)** · Database: **SQL (PostgreSQL)**.
 Koi XAMPP / PHP ki zaroorat nahi — sirf **Node.js** aur **PostgreSQL** chahiye.
